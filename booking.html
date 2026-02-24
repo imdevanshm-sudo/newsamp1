@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>London House - Booking Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { primary: '#e7b923', ink: '#1b180e', soft: '#f8f8f6' }, fontFamily: { serif: ['Playfair Display', 'serif'], sans: ['Public Sans', 'sans-serif']}}}}
+  </script>
+</head>
+<body class="bg-soft text-ink font-sans min-h-screen flex flex-col">
+  <header class="bg-white border-b border-[#f3f0e7]">
+    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="index.html" class="font-serif text-2xl italic">London House</a>
+      <nav class="flex gap-6 text-xs uppercase tracking-[0.15em]">
+        <a href="services.html">Services</a>
+        <a href="academy.html">Academy</a>
+        <a href="booking.html" class="text-primary">Booking</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl w-full mx-auto px-6 py-12 flex-1">
+    <h1 class="font-serif italic text-5xl text-center">Book Your Appointment</h1>
+    <p class="text-center mt-3 text-xs uppercase tracking-[0.2em] text-gray-500">Experience the art of beauty</p>
+
+    <div class="mt-12 grid lg:grid-cols-[1fr_300px] gap-8">
+      <section class="bg-white border border-[#f3f0e7] p-8">
+        <div class="mb-8 flex justify-between text-xs uppercase tracking-[0.15em]">
+          <span class="text-primary font-bold">Service</span>
+          <span class="text-gray-400">Date</span>
+          <span class="text-gray-400">Details</span>
+        </div>
+
+        <h2 class="font-serif text-2xl mb-5">Popular Treatments</h2>
+        <div class="space-y-3">
+          <label class="flex justify-between border border-[#f3f0e7] p-4 cursor-pointer"><span>Bridal Makeup</span><span>₹ 15,000</span></label>
+          <label class="flex justify-between border border-[#f3f0e7] p-4 cursor-pointer"><span>Signature Hair Spa</span><span>₹ 4,500</span></label>
+          <label class="flex justify-between border border-[#f3f0e7] p-4 cursor-pointer"><span>Golden Facial</span><span>₹ 6,200</span></label>
+        </div>
+
+        <div class="mt-10">
+          <h3 class="font-serif text-2xl mb-4">Your Details</h3>
+          <form class="grid md:grid-cols-2 gap-4">
+            <input type="text" placeholder="Full Name" class="border-[#e5e7eb]" />
+            <input type="tel" placeholder="Phone" class="border-[#e5e7eb]" />
+            <input type="email" placeholder="Email" class="md:col-span-2 border-[#e5e7eb]" />
+          </form>
+        </div>
+      </section>
+
+      <aside class="bg-white border border-[#f3f0e7] p-7 h-fit sticky top-6">
+        <h3 class="font-serif text-2xl mb-6">Summary</h3>
+        <div class="space-y-4 text-sm">
+          <p><strong>Service:</strong> Bridal Makeup</p>
+          <p><strong>Date:</strong> Oct 24, 2026</p>
+          <p><strong>Time:</strong> 10:00 AM</p>
+        </div>
+        <div class="mt-6 pt-6 border-t border-[#f3f0e7] flex justify-between items-end">
+          <span class="text-xs uppercase tracking-[0.15em]">Total</span>
+          <span class="font-serif text-2xl text-primary">₹ 15,000</span>
+        </div>
+        <button class="w-full mt-6 h-11 bg-ink text-white text-xs uppercase tracking-[0.15em] hover:bg-primary hover:text-ink transition">Confirm</button>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

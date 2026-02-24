@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard - London House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#fafafa] text-[#1A1A1A] font-[Lato] h-screen overflow-hidden">
+  <div class="flex h-full">
+    <aside class="hidden md:flex w-20 border-r border-[#F2F0EB] bg-white flex-col items-center py-8">
+      <a href="index.html" class="w-10 h-10 bg-[#1A1A1A] text-white flex items-center justify-center font-[Playfair Display] text-xl italic">L</a>
+      <nav class="mt-12 flex flex-col gap-6 text-xs uppercase tracking-wider text-gray-500">
+        <a href="admin.html" class="text-black">Dash</a>
+        <a href="booking.html">Book</a>
+        <a href="services.html">Serv</a>
+      </nav>
+    </aside>
+
+    <main class="flex-1 overflow-y-auto p-6 md:p-10">
+      <header class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <p class="text-xs uppercase tracking-[0.15em] text-[#D4AF37]">Tuesday, Feb 24, 2026</p>
+          <h1 class="font-[Playfair Display] italic text-4xl">Daily Overview</h1>
+        </div>
+        <div class="text-right">
+          <p class="text-xs uppercase tracking-[0.15em] text-gray-500">Total Bookings</p>
+          <p class="font-[Playfair Display] text-4xl">12</p>
+        </div>
+      </header>
+
+      <section class="bg-white border border-[#F2F0EB]">
+        <div class="grid grid-cols-12 gap-4 p-4 text-[10px] uppercase tracking-[0.15em] text-gray-500 border-b border-[#F2F0EB]">
+          <div class="col-span-2">Time</div>
+          <div class="col-span-3">Client</div>
+          <div class="col-span-3">Service</div>
+          <div class="col-span-2">Stylist</div>
+          <div class="col-span-2">Status</div>
+        </div>
+        <div class="grid grid-cols-12 gap-4 p-4 border-b border-[#F2F0EB]">
+          <div class="col-span-2">09:00</div>
+          <div class="col-span-3">Elena Gilbert</div>
+          <div class="col-span-3">Bridal Makeup Trial</div>
+          <div class="col-span-2">Sarah J.</div>
+          <div class="col-span-2"><span class="text-green-700">Confirmed</span></div>
+        </div>
+        <div class="grid grid-cols-12 gap-4 p-4 border-b border-[#F2F0EB] bg-[#FAFAFA]">
+          <div class="col-span-2">10:30</div>
+          <div class="col-span-3">Aarav Singh</div>
+          <div class="col-span-3">Deep Tissue Massage</div>
+          <div class="col-span-2">Priya M.</div>
+          <div class="col-span-2"><span class="text-[#D4AF37]">Pending</span></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

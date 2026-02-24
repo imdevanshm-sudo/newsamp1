@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found - London House</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&family=Public+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { primary: '#1A1A1A', gold: '#D4AF37' }, fontFamily: { serif: ['Playfair Display', 'serif'], sans: ['Public Sans', 'sans-serif'] }}}}
+  </script>
+</head>
+<body class="bg-white text-primary font-sans min-h-screen flex flex-col items-center justify-center px-6">
+  <h1 class="font-serif italic text-6xl md:text-8xl text-gold">404</h1>
+  <p class="mt-4 text-lg text-gray-600">This page could not be found.</p>
+  <a href="index.html" class="mt-8 inline-block border border-primary px-8 py-3 text-xs uppercase tracking-[0.2em] hover:bg-primary hover:text-white transition">Return Home</a>
+  <nav class="mt-10 flex gap-6 text-xs uppercase tracking-[0.15em] text-gray-500">
+    <a href="services.html" class="hover:text-gold">Services</a>
+    <a href="academy.html" class="hover:text-gold">Academy</a>
+    <a href="booking.html" class="hover:text-gold">Booking</a>
+  </nav>
+</body>
+</html>
